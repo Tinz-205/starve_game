@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bccc1b2a23e149b5b11f8efb25375, type: 3}
+  m_Name: CuaDa
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.AnimalData
+  displayName: "Cua \u0111\xE1"
+  temperament: 1
+  health: 40
+  loot:
+  - item: {fileID: 11400000, guid: e185e8006facaa041ac9ae2f11420de9, type: 2}
+    min: 1
+    max: 2
+  points: 15
+  killText: "b\u1ECB cua \u0111\xE1 k\u1EB9p"
+  warning: 
+  voice: 45
+  attackSound: 40
+  walkSpeed: 1.1
+  runSpeed: 3.2
+  lowestGround: 1
+  highestGround: 2
+  roamRadius: 5
+  senseRadius: 6
+  giveUpDistance: 20
+  fearsFire: 0
+  damage: 8
+  reach: 1.6
+  windupSeconds: 0.45
+  lungeSpeed: 6
+  lungeSeconds: 0.2
+  hitRadius: 1
+  recoverSeconds: 1.4
+  poisonSeconds: 0
+  burnSeconds: 0
+  heavy: 0
+  burrows: 0
+  boss: 0
+  zone: 2
+  offShore: -4
+  groupSize: 1
+  amount: 22
+  returnSeconds: 180

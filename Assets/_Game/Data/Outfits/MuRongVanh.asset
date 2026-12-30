@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08e8fd99847a6d1408ab60f6241d685d, type: 3}
+  m_Name: MuRongVanh
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Items.OutfitData
+  idleDown:
+  - {fileID: 21300000, guid: e39a2990e0995c64a9ec4431866bc868, type: 3}
+  - {fileID: 21300000, guid: 0ec083a9ec88f564bb26f47f7ae8446c, type: 3}
+  idleUp:
+  - {fileID: 21300000, guid: d7766272abb1db84b9b6e55d38c67817, type: 3}
+  - {fileID: 21300000, guid: a9588651c0a73ef4f83ee2a3c9c331de, type: 3}
+  idleSide:
+  - {fileID: 21300000, guid: 598fb9661819a574f8acfddb8b4d9fc9, type: 3}
+  - {fileID: 21300000, guid: 5b8f72eaef20c2f4f9a4d56f7cef4e7b, type: 3}
+  walkDown:
+  - {fileID: 21300000, guid: 4a2e3936f3f711345b59fdf8b57832a2, type: 3}
+  - {fileID: 21300000, guid: 79757b2302ba575489e914c981207d96, type: 3}
+  - {fileID: 21300000, guid: 948dccf22cc749346987848d6f49914f, type: 3}
+  - {fileID: 21300000, guid: efe83d35401bc844ca999bf2f0fe5fb5, type: 3}
+  walkUp:
+  - {fileID: 21300000, guid: 2ebb88147a061314e9a5a40b81d79610, type: 3}
+  - {fileID: 21300000, guid: 55b5b61505227b549899ddb0a43884b9, type: 3}
+  - {fileID: 21300000, guid: 15586765827e5c24db860abab9e35457, type: 3}
+  - {fileID: 21300000, guid: 6cf5737401600dc4d9a397ed117b0de3, type: 3}
+  walkSide:
+  - {fileID: 21300000, guid: c857b495719e88945be6ad5a493b4990, type: 3}
+  - {fileID: 21300000, guid: 81b43f5d61da45240a03e77d71cd6d31, type: 3}
+  - {fileID: 21300000, guid: 85dcdc8680ca8f242b1429f9bd21de3b, type: 3}
+  - {fileID: 21300000, guid: 3811c395f4641b6438df86b4549d8ff9, type: 3}
+  showsShirt: 1
+  coversHead: 1

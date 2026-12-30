@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bccc1b2a23e149b5b11f8efb25375, type: 3}
+  m_Name: SoiXam
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.AnimalData
+  displayName: "S\xF3i x\xE1m"
+  temperament: 2
+  health: 50
+  loot:
+  - item: {fileID: 11400000, guid: ccba97c93f3d63c4ba581947baba98f1, type: 2}
+    min: 1
+    max: 1
+  - item: {fileID: 11400000, guid: 379843b043ad5cb429e5a59b6f7e9d12, type: 2}
+    min: 1
+    max: 2
+  points: 25
+  killText: "b\u1ECB s\xF3i x\xE1m c\u1EAFn"
+  warning: 
+  voice: 39
+  attackSound: 40
+  walkSpeed: 1.8
+  runSpeed: 6.2
+  lowestGround: 1
+  highestGround: 3
+  roamRadius: 12
+  senseRadius: 14
+  giveUpDistance: 26
+  fearsFire: 1
+  damage: 15
+  reach: 2.3
+  windupSeconds: 0.4
+  lungeSpeed: 12
+  lungeSeconds: 0.26
+  hitRadius: 1
+  recoverSeconds: 1.6
+  poisonSeconds: 0
+  burnSeconds: 0
+  heavy: 0
+  burrows: 0
+  boss: 0
+  zone: 0
+  offShore: 0
+  groupSize: 1
+  amount: 5
+  returnSeconds: 240

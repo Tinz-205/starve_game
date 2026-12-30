@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bccc1b2a23e149b5b11f8efb25375, type: 3}
+  m_Name: ThuyQuai
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.AnimalData
+  displayName: "Th\u1EE7y qu\xE1i"
+  temperament: 5
+  health: 300
+  loot:
+  - item: {fileID: 11400000, guid: 785be8ca037a710429bdd9393cf2b12d, type: 2}
+    min: 3
+    max: 4
+  points: 200
+  killText: "b\u1ECB th\u1EE7y qu\xE1i k\xE9o xu\u1ED1ng bi\u1EC3n"
+  warning: "M\u1EB7t n\u01B0\u1EDBc cu\u1ED9n l\xEAn, th\u1EE7y qu\xE1i t\u1EDBi! Ch\xE8o \u0111i ngay."
+  voice: 50
+  attackSound: 40
+  walkSpeed: 1.2
+  runSpeed: 4.4
+  lowestGround: 0
+  highestGround: 0
+  roamRadius: 14
+  senseRadius: 13
+  giveUpDistance: 24
+  fearsFire: 0
+  damage: 35
+  reach: 3.2
+  windupSeconds: 0.8
+  lungeSpeed: 6
+  lungeSeconds: 0.3
+  hitRadius: 2.4
+  recoverSeconds: 1.8
+  poisonSeconds: 0
+  burnSeconds: 0
+  heavy: 1
+  burrows: 0
+  boss: 0
+  zone: 2
+  offShore: 60
+  groupSize: 1
+  amount: 4
+  returnSeconds: 900

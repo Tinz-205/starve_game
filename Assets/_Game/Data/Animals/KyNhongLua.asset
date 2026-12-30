@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bccc1b2a23e149b5b11f8efb25375, type: 3}
+  m_Name: KyNhongLua
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.AnimalData
+  displayName: "K\u1EF3 nh\xF4ng l\u1EEDa"
+  temperament: 3
+  health: 110
+  loot:
+  - item: {fileID: 11400000, guid: 7b7705c1ac3f52348a3671258232413d, type: 2}
+    min: 1
+    max: 2
+  - item: {fileID: 11400000, guid: ccba97c93f3d63c4ba581947baba98f1, type: 2}
+    min: 1
+    max: 2
+  points: 80
+  killText: "b\u1ECB k\u1EF3 nh\xF4ng l\u1EEDa thi\xEAu"
+  warning: 
+  voice: 48
+  attackSound: 55
+  walkSpeed: 1.4
+  runSpeed: 4.8
+  lowestGround: 7
+  highestGround: 8
+  roamRadius: 7
+  senseRadius: 9
+  giveUpDistance: 20
+  fearsFire: 0
+  damage: 22
+  reach: 2.5
+  windupSeconds: 0.5
+  lungeSpeed: 9
+  lungeSeconds: 0.24
+  hitRadius: 1.4
+  recoverSeconds: 1.4
+  poisonSeconds: 0
+  burnSeconds: 4
+  heavy: 1
+  burrows: 0
+  boss: 0
+  zone: 4
+  offShore: 0
+  groupSize: 1
+  amount: 14
+  returnSeconds: 420

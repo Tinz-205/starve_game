@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f6e08ccdb0bf874c9800c542e6923bd, type: 3}
+  m_Name: KieuToc
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Player.LookPainter
+  hairDown:
+  - {fileID: 2800000, guid: 0f4b715712110884eacd322980ea4290, type: 3}
+  - {fileID: 2800000, guid: 43b391a227a9cde4dab70915d5129a2c, type: 3}
+  - {fileID: 2800000, guid: f5087dd5bd13dec48b2744c3655e0770, type: 3}
+  - {fileID: 2800000, guid: 94754972e63bced44875127d140efdc1, type: 3}
+  hairUp:
+  - {fileID: 2800000, guid: e9b711fd311cef74eb19d006eb21f808, type: 3}
+  - {fileID: 2800000, guid: 631518e38f3de4d4db86d2713c2b5dfe, type: 3}
+  - {fileID: 2800000, guid: 27c0f1424411bf44d816540a5391e233, type: 3}
+  - {fileID: 2800000, guid: 276c14a5d65d52543b22a2e8322705fa, type: 3}
+  hairSide:
+  - {fileID: 2800000, guid: ae49bc64a82e58149a1ac569d987e2ce, type: 3}
+  - {fileID: 2800000, guid: 7c4feb831bc5c664cb9b8ac22fb679fe, type: 3}
+  - {fileID: 2800000, guid: 3d25427025f4ff64ba2a4dbecebbc5a5, type: 3}
+  - {fileID: 2800000, guid: 594f85b4ecafadb4fbf2ce996e4e3617, type: 3}
+  belowHat: 10

@@ -1,0 +1,413 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f45519116b566c47b658ef134775663, type: 3}
+  m_Name: TiengDong
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Audio.SoundBank
+  sounds:
+  - name: Swing
+    id: 1
+    clips:
+    - {fileID: 8300000, guid: ea9c0ce3d1714f3408bc8ae7eafaddd7, type: 3}
+    - {fileID: 8300000, guid: 3acb13414ca66024a842e65a1d0eb22b, type: 3}
+    volume: 0.3
+    pitchSpread: 0.1
+    range: 9
+  - name: Slash
+    id: 2
+    clips:
+    - {fileID: 8300000, guid: 32bc64939b6f14347859682494d303f4, type: 3}
+    volume: 0.42
+    pitchSpread: 0.08
+    range: 10
+  - name: Chop
+    id: 3
+    clips:
+    - {fileID: 8300000, guid: 5e2b4a7e1a62f2747ac2754f8f95cfcc, type: 3}
+    - {fileID: 8300000, guid: cac09a0c2b2a3d449ad9438630281f22, type: 3}
+    - {fileID: 8300000, guid: acff579c1c87a1a4ab9a1fc7b4f57fbf, type: 3}
+    volume: 0.7
+    pitchSpread: 0.07
+    range: 13
+  - name: TreeFall
+    id: 4
+    clips:
+    - {fileID: 8300000, guid: ab2186575f78c2a4f890ac7acdb31bcb, type: 3}
+    volume: 0.8
+    pitchSpread: 0.05
+    range: 18
+  - name: Mine
+    id: 5
+    clips:
+    - {fileID: 8300000, guid: e07dbe0d5a4a81e46ac9ca509e0399c6, type: 3}
+    - {fileID: 8300000, guid: 2fa28fe59835ae94fa7a7adf855b842f, type: 3}
+    - {fileID: 8300000, guid: 5e29fdc2066d02e4bb7a6a1bb2648871, type: 3}
+    volume: 0.62
+    pitchSpread: 0.07
+    range: 13
+  - name: RockBreak
+    id: 6
+    clips:
+    - {fileID: 8300000, guid: 3d953b1c373f6674b8d7a457ead525b8, type: 3}
+    volume: 0.75
+    pitchSpread: 0.05
+    range: 16
+  - name: Pick
+    id: 7
+    clips:
+    - {fileID: 8300000, guid: b5efe24d816d80d4b9a4eaa0d436b5b5, type: 3}
+    - {fileID: 8300000, guid: 7bebc3252cf438a4ba58dcfe49016fb1, type: 3}
+    volume: 0.6
+    pitchSpread: 0.08
+    range: 9
+  - name: Hit
+    id: 8
+    clips:
+    - {fileID: 8300000, guid: 527caf659df07944e82e8cd8aead90e4, type: 3}
+    - {fileID: 8300000, guid: fcf22eb5e59d4dc4db73f17980487373, type: 3}
+    volume: 0.7
+    pitchSpread: 0.07
+    range: 13
+  - name: Hurt
+    id: 9
+    clips:
+    - {fileID: 8300000, guid: 1ac8d828e5437ba4aa0926b7464b0b3a, type: 3}
+    - {fileID: 8300000, guid: e050c4b41de787b498a2332edc3684a6, type: 3}
+    volume: 0.65
+    pitchSpread: 0.07
+    range: 13
+  - name: Die
+    id: 10
+    clips:
+    - {fileID: 8300000, guid: 13f8dadffbfd43447bdb57aafc5f5d9b, type: 3}
+    volume: 0.8
+    pitchSpread: 0.03
+    range: 16
+  - name: Eat
+    id: 11
+    clips:
+    - {fileID: 8300000, guid: 51ca7717216141c41863460ed5adaf26, type: 3}
+    volume: 0.7
+    pitchSpread: 0.07
+    range: 13
+  - name: Drink
+    id: 12
+    clips:
+    - {fileID: 8300000, guid: b1430efaada817641859882af1c3b535, type: 3}
+    volume: 0.7
+    pitchSpread: 0.07
+    range: 13
+  - name: Pickup
+    id: 13
+    clips:
+    - {fileID: 8300000, guid: ab3c1329d6d37af45ae09e4ebb3987fe, type: 3}
+    volume: 0.6
+    pitchSpread: 0.04
+    range: 13
+  - name: Craft
+    id: 14
+    clips:
+    - {fileID: 8300000, guid: 82dce230627c7144db807dda200a07b2, type: 3}
+    volume: 0.65
+    pitchSpread: 0.03
+    range: 13
+  - name: Equip
+    id: 15
+    clips:
+    - {fileID: 8300000, guid: 0bd30f57f98cea1489addae3b23722f3, type: 3}
+    volume: 0.65
+    pitchSpread: 0.04
+    range: 13
+  - name: Place
+    id: 16
+    clips:
+    - {fileID: 8300000, guid: 77612a7570355044680eb8f5ca4fbeb2, type: 3}
+    volume: 0.75
+    pitchSpread: 0.07
+    range: 13
+  - name: BuildHit
+    id: 17
+    clips:
+    - {fileID: 8300000, guid: 8ba3c6ca891608343a7e8a6a52003a20, type: 3}
+    volume: 0.65
+    pitchSpread: 0.08
+    range: 15
+  - name: BuildBreak
+    id: 18
+    clips:
+    - {fileID: 8300000, guid: 359c4a294c9ad1140979a85c530131de, type: 3}
+    volume: 0.8
+    pitchSpread: 0.05
+    range: 18
+  - name: DoorOpen
+    id: 19
+    clips:
+    - {fileID: 8300000, guid: 3be12fc4cd52b844b9c16a515a5863f6, type: 3}
+    volume: 0.55
+    pitchSpread: 0.05
+    range: 11
+  - name: DoorClose
+    id: 20
+    clips:
+    - {fileID: 8300000, guid: 50449a1ac0cdb5e489551a09fda619e5, type: 3}
+    volume: 0.6
+    pitchSpread: 0.05
+    range: 11
+  - name: ChestOpen
+    id: 21
+    clips:
+    - {fileID: 8300000, guid: 14497b3cb031bdb4ab4710a7b7d8aaf7, type: 3}
+    volume: 0.6
+    pitchSpread: 0.03
+    range: 13
+  - name: ChestClose
+    id: 22
+    clips:
+    - {fileID: 8300000, guid: bc1fef7604277094985ef2c00aa45572, type: 3}
+    volume: 0.6
+    pitchSpread: 0.03
+    range: 13
+  - name: Cook
+    id: 23
+    clips:
+    - {fileID: 8300000, guid: 268755a68fbfcb6499e0cba918dd820d, type: 3}
+    volume: 0.7
+    pitchSpread: 0.07
+    range: 13
+  - name: Fuel
+    id: 24
+    clips:
+    - {fileID: 8300000, guid: baeb442546d20404a82ce1a32d406839, type: 3}
+    volume: 0.7
+    pitchSpread: 0.07
+    range: 13
+  - name: Click
+    id: 25
+    clips:
+    - {fileID: 8300000, guid: 796e60588742fa741b9b29d094838ef8, type: 3}
+    volume: 0.4
+    pitchSpread: 0.02
+    range: 13
+  - name: Fail
+    id: 26
+    clips:
+    - {fileID: 8300000, guid: 95d56b9203bf70c4aa867d7190e1719f, type: 3}
+    volume: 0.45
+    pitchSpread: 0
+    range: 13
+  - name: Good
+    id: 27
+    clips:
+    - {fileID: 8300000, guid: 13471d9a7c784974fb9c392ffba97e80, type: 3}
+    volume: 0.55
+    pitchSpread: 0
+    range: 13
+  - name: Danger
+    id: 28
+    clips:
+    - {fileID: 8300000, guid: 8d79ed02004ca5342aebf110b0d53101, type: 3}
+    volume: 0.6
+    pitchSpread: 0
+    range: 13
+  - name: Chat
+    id: 29
+    clips:
+    - {fileID: 8300000, guid: 7cb6208638d45c2438fbfecd01119424, type: 3}
+    volume: 0.45
+    pitchSpread: 0.02
+    range: 13
+  - name: StepGrass
+    id: 30
+    clips:
+    - {fileID: 8300000, guid: 0daab5193468b964eb601f11fc71b711, type: 3}
+    - {fileID: 8300000, guid: b3b9e527e3e31274ebd98fefa634f98d, type: 3}
+    volume: 0.26
+    pitchSpread: 0.12
+    range: 8
+  - name: StepSand
+    id: 31
+    clips:
+    - {fileID: 8300000, guid: b4675ff3ba0bfad40b82bb69a517c275, type: 3}
+    - {fileID: 8300000, guid: e30eca75b07d7b64f95b5309c89369fd, type: 3}
+    volume: 0.26
+    pitchSpread: 0.12
+    range: 8
+  - name: StepSnow
+    id: 32
+    clips:
+    - {fileID: 8300000, guid: f738a87dea4ca1346a594a7c1a51010e, type: 3}
+    - {fileID: 8300000, guid: 3389ca73df4504c45962faac1d53109e, type: 3}
+    volume: 0.34
+    pitchSpread: 0.1
+    range: 8
+  - name: StepStone
+    id: 33
+    clips:
+    - {fileID: 8300000, guid: 98448ae73b01df34481ba2bde56fe492, type: 3}
+    - {fileID: 8300000, guid: de51db7cbac91194bb40b10e9f767246, type: 3}
+    volume: 0.28
+    pitchSpread: 0.12
+    range: 8
+  - name: Splash
+    id: 34
+    clips:
+    - {fileID: 8300000, guid: 1b1aaeb05d7b1af449d3ea3c2dc99fb6, type: 3}
+    - {fileID: 8300000, guid: b97b5a7f0cdbe6f468395ea6f7468430, type: 3}
+    volume: 0.36
+    pitchSpread: 0.12
+    range: 10
+  - name: Plunge
+    id: 35
+    clips:
+    - {fileID: 8300000, guid: d4994c312d777894dbc5f3f317d27e1a, type: 3}
+    volume: 0.65
+    pitchSpread: 0.07
+    range: 13
+  - name: Paddle
+    id: 36
+    clips:
+    - {fileID: 8300000, guid: 535f1a06585e56d4e8d309a85c3c810d, type: 3}
+    volume: 0.42
+    pitchSpread: 0.1
+    range: 11
+  - name: Chicken
+    id: 37
+    clips:
+    - {fileID: 8300000, guid: 51cc0e37b2f714942a520e1f357cc4bc, type: 3}
+    volume: 0.5
+    pitchSpread: 0.12
+    range: 11
+  - name: Boar
+    id: 38
+    clips:
+    - {fileID: 8300000, guid: 60ca3c03b20b4b04fa30ebd37da1d701, type: 3}
+    volume: 0.65
+    pitchSpread: 0.1
+    range: 14
+  - name: Wolf
+    id: 39
+    clips:
+    - {fileID: 8300000, guid: a563bc1cdd9a0944397e1f22efdb226a, type: 3}
+    volume: 0.7
+    pitchSpread: 0.1
+    range: 15
+  - name: Bite
+    id: 40
+    clips:
+    - {fileID: 8300000, guid: 69f3f2cc5ffb2814c8ca40506b17e984, type: 3}
+    volume: 0.65
+    pitchSpread: 0.1
+    range: 13
+  - name: Howl
+    id: 41
+    clips:
+    - {fileID: 8300000, guid: 4517afe731a6d9b45b01be8c8168a406, type: 3}
+    volume: 0.7
+    pitchSpread: 0.03
+    range: 40
+  - name: Bear
+    id: 42
+    clips:
+    - {fileID: 8300000, guid: ad7e9afe087e4bc408039b5e7c86a51a, type: 3}
+    volume: 0.8
+    pitchSpread: 0.08
+    range: 16
+  - name: Deer
+    id: 43
+    clips:
+    - {fileID: 8300000, guid: d7b25270395175d4bac3dc0f35f5ed24, type: 3}
+    volume: 0.5
+    pitchSpread: 0.1
+    range: 13
+  - name: Croc
+    id: 44
+    clips:
+    - {fileID: 8300000, guid: fe27011d3a835f549915bf3d648cbf3d, type: 3}
+    volume: 0.7
+    pitchSpread: 0.08
+    range: 14
+  - name: Crab
+    id: 45
+    clips:
+    - {fileID: 8300000, guid: bd036b4b9cb05ab459b5529f0c8ca1bd, type: 3}
+    volume: 0.5
+    pitchSpread: 0.1
+    range: 10
+  - name: Rustle
+    id: 46
+    clips:
+    - {fileID: 8300000, guid: 7eac094a03f6d1c4b868051cd9510f35, type: 3}
+    volume: 0.7
+    pitchSpread: 0.08
+    range: 12
+  - name: Scorpion
+    id: 47
+    clips:
+    - {fileID: 8300000, guid: 3592024445f118b46b85ee3820f70938, type: 3}
+    volume: 0.65
+    pitchSpread: 0.08
+    range: 14
+  - name: Hiss
+    id: 48
+    clips:
+    - {fileID: 8300000, guid: 1e860e15735382747b89de5bc132c0ed, type: 3}
+    volume: 0.65
+    pitchSpread: 0.08
+    range: 14
+  - name: Shark
+    id: 49
+    clips:
+    - {fileID: 8300000, guid: 3b0022058cdd3da4db237e809c88badc, type: 3}
+    volume: 0.7
+    pitchSpread: 0.06
+    range: 14
+  - name: Monster
+    id: 50
+    clips:
+    - {fileID: 8300000, guid: 6e2cc8f6b15ad2b4087a3de76522efbd, type: 3}
+    volume: 0.85
+    pitchSpread: 0.05
+    range: 22
+  - name: AnimalDie
+    id: 51
+    clips:
+    - {fileID: 8300000, guid: 5d24b11ff174ba6458d3065245d78c2c, type: 3}
+    volume: 0.6
+    pitchSpread: 0.12
+    range: 13
+  - name: Giant
+    id: 52
+    clips:
+    - {fileID: 8300000, guid: 07c395bea667bec4cb53f22ee1c55fa9, type: 3}
+    volume: 0.9
+    pitchSpread: 0.04
+    range: 28
+  - name: Slam
+    id: 53
+    clips:
+    - {fileID: 8300000, guid: ce98a282ae0699b4c928e13117079266, type: 3}
+    volume: 0.9
+    pitchSpread: 0.05
+    range: 24
+  - name: RockLand
+    id: 54
+    clips:
+    - {fileID: 8300000, guid: 21856b090b7c6a049a895fda42631e3a, type: 3}
+    volume: 0.8
+    pitchSpread: 0.07
+    range: 20
+  - name: Flame
+    id: 55
+    clips:
+    - {fileID: 8300000, guid: d3e1e461e424b92449e116172fe12379, type: 3}
+    volume: 0.7
+    pitchSpread: 0.07
+    range: 15

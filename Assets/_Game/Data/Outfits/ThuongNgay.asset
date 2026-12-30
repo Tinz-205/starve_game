@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08e8fd99847a6d1408ab60f6241d685d, type: 3}
+  m_Name: ThuongNgay
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Items.OutfitData
+  idleDown:
+  - {fileID: 21300000, guid: 38081e5fa8b77fb4c9d4a10a865d72f7, type: 3}
+  - {fileID: 21300000, guid: aaef56a8abd2b784ab1ff0b3305200fc, type: 3}
+  idleUp:
+  - {fileID: 21300000, guid: 8d41bfdde826f0d42ae0e632f0011964, type: 3}
+  - {fileID: 21300000, guid: 72f7c61d5cb33924d8d9e7b90053be8f, type: 3}
+  idleSide:
+  - {fileID: 21300000, guid: f7a21ed51e942db448421d99050e247b, type: 3}
+  - {fileID: 21300000, guid: 09bd62e0d542e1448b867f91d88d4107, type: 3}
+  walkDown:
+  - {fileID: 21300000, guid: c4205c07f326f0341a2fc52d4d642f06, type: 3}
+  - {fileID: 21300000, guid: be5d57e07134b4241b536c12a11b206e, type: 3}
+  - {fileID: 21300000, guid: abc1d3bf8832a8e46989e168dfd1b056, type: 3}
+  - {fileID: 21300000, guid: d5a16a5bab767ee4e8a7e3005b307634, type: 3}
+  walkUp:
+  - {fileID: 21300000, guid: 1c13572e0b5e2e64b8b2ee6bf14785e4, type: 3}
+  - {fileID: 21300000, guid: 5d7db9e911218a74eaac3e1d2a85f9e1, type: 3}
+  - {fileID: 21300000, guid: 60b71dbe10e14294ab8e8b3961f9f4df, type: 3}
+  - {fileID: 21300000, guid: e2994b857d3556840afafd72fca55f8e, type: 3}
+  walkSide:
+  - {fileID: 21300000, guid: 87c4337244297314bb1c4ca12137b39b, type: 3}
+  - {fileID: 21300000, guid: 17404454b68443849bc6f3a2592fe872, type: 3}
+  - {fileID: 21300000, guid: 87711d47307b05741af2aa0db89bc023, type: 3}
+  - {fileID: 21300000, guid: b4bb3089340f8a24383d484969a63bd2, type: 3}
+  showsShirt: 1
+  coversHead: 0

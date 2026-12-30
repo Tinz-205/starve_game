@@ -1,0 +1,113 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6141824003034099116
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 835548792136400991}
+  - component: {fileID: 2875303692671276516}
+  - component: {fileID: 4567659207613916306}
+  - component: {fileID: 2227275694481930185}
+  m_Layer: 0
+  m_Name: phong_choi
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &835548792136400991
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6141824003034099116}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2875303692671276516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6141824003034099116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Netcode.Runtime::Unity.Netcode.NetworkObject
+  GlobalObjectIdHash: 2314303896
+  InScenePlacedSourceGlobalObjectIdHash: 0
+  GhostObject: {fileID: 0}
+  HasGhost: 0
+  HadBridge: 0
+  m_InScenePlacedDisabledByDefault: 0
+  DeferredDespawnTick: 0
+  Ownership: 1
+  AlwaysReplicateAsRoot: 0
+  SynchronizeTransform: 1
+  m_InScenePlaced: 0
+  ActiveSceneSynchronization: 0
+  SceneMigrationSynchronization: 1
+  SpawnWithObservers: 1
+  DontDestroyWithOwner: 0
+  AutoObjectParentSync: 1
+  SyncOwnerTransformWhenParented: 1
+  AllowOwnerToParent: 0
+  NetworkObjectBridge: {fileID: 0}
+--- !u!114 &4567659207613916306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6141824003034099116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e41ecde629d09cd41b21c467a1ebb7bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Network.Room
+  ShowTopMostFoldoutHeaderGroup: 1
+--- !u!114 &2227275694481930185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6141824003034099116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0989d39b10c120d428e6c040f5c83875, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.Wildlife
+  ShowTopMostFoldoutHeaderGroup: 1
+  species:
+  - {fileID: 6190482862311765256, guid: ef332bad76a8729478a7ce1715ccc23a, type: 3}
+  - {fileID: 9122114846338336486, guid: 3859eefc0acb1604cb1de0cc4a9d8d26, type: 3}
+  - {fileID: 6967797822152425678, guid: b73b97579a9707247a5071a7368f4a37, type: 3}
+  - {fileID: 1449581971214381023, guid: 1b11f55e23662fe4c9799e4b5fb387f1, type: 3}
+  - {fileID: 7410111887416205963, guid: 5971325aa872a184db7722c2f6571999, type: 3}
+  - {fileID: 3647735719571643347, guid: ab5ea6a6f28582f4a83fa541e8a66712, type: 3}
+  - {fileID: 8924682383240915847, guid: 1e9c937de9eb63946830a94f7eb1e9cf, type: 3}
+  - {fileID: 7264134692841454856, guid: d3b6996d1056b4f49a93d95b91772058, type: 3}
+  - {fileID: 771543462462083817, guid: 5976b95aa57e96f4b99fbd9ef76c3ac8, type: 3}
+  - {fileID: 7192449201246459884, guid: 829d7bd35a6c42c458faa4b6cca2febf, type: 3}
+  - {fileID: 5231856436833441253, guid: edfa02f44c2caa446b337907d713c0d3, type: 3}
+  - {fileID: 6804690141043507139, guid: 345396ac9a883bc46858f06ca0d1cf8b, type: 3}
+  - {fileID: 6626822562516674076, guid: 3b5d6c52da44f7746afec52e4f252fce, type: 3}
+  - {fileID: 8617175034187113537, guid: 4f0aabb0f8f0d8142b7061bd489c3641, type: 3}
+  - {fileID: 1297645199864144940, guid: 1912284d0fee5634489ef47694888450, type: 3}
+  huntPauseSeconds: 75
+  graceSeconds: 40
+  firstNightPack: 2
+  laterPack: 3

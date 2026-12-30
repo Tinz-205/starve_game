@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7d3fc92a63462f4aa2abef2403ae158, type: 3}
+  m_Name: meat
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Items.ItemData
+  displayName: "Th\u1ECBt s\u1ED1ng"
+  icon: {fileID: 21300000, guid: 2af0c8fbfb645b9439c88db5c82d8ea4, type: 3}
+  kind: 1
+  maxStack: 99
+  food: 10
+  water: 0
+  health: -10
+  cooked: {fileID: 11400000, guid: def0f849b0df53a4ebd369d1214e11b4, type: 2}
+  healOverTime: 0
+  armor: 0
+  coldProtection: 0
+  outfit: {fileID: 0}
+  tool: 0
+  damage: 4
+  lightRadius: 0
+  warmthPerSecond: 0
+  placedPrefab: {fileID: 0}
+  placeRadius: 0.55
+  fuelSeconds: 0

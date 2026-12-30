@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bccc1b2a23e149b5b11f8efb25375, type: 3}
+  m_Name: LonRung
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.AnimalData
+  displayName: "L\u1EE3n r\u1EEBng"
+  temperament: 1
+  health: 60
+  loot:
+  - item: {fileID: 11400000, guid: ccba97c93f3d63c4ba581947baba98f1, type: 2}
+    min: 2
+    max: 2
+  - item: {fileID: 11400000, guid: 379843b043ad5cb429e5a59b6f7e9d12, type: 2}
+    min: 1
+    max: 2
+  points: 20
+  killText: "b\u1ECB l\u1EE3n r\u1EEBng h\xFAc"
+  warning: 
+  voice: 38
+  attackSound: 40
+  walkSpeed: 1.4
+  runSpeed: 5.2
+  lowestGround: 1
+  highestGround: 3
+  roamRadius: 9
+  senseRadius: 6
+  giveUpDistance: 20
+  fearsFire: 0
+  damage: 12
+  reach: 3.6
+  windupSeconds: 0.55
+  lungeSpeed: 11
+  lungeSeconds: 0.4
+  hitRadius: 1
+  recoverSeconds: 1.6
+  poisonSeconds: 0
+  burnSeconds: 0
+  heavy: 0
+  burrows: 0
+  boss: 0
+  zone: 0
+  offShore: 0
+  groupSize: 1
+  amount: 16
+  returnSeconds: 180

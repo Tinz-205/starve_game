@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bccc1b2a23e149b5b11f8efb25375, type: 3}
+  m_Name: BoCapLon
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.AnimalData
+  displayName: "B\u1ECD c\u1EA1p l\u1EDBn"
+  temperament: 6
+  health: 90
+  loot:
+  - item: {fileID: 11400000, guid: 0663718dd1193e540978ac1632a48873, type: 2}
+    min: 1
+    max: 2
+  points: 50
+  killText: "b\u1ECB b\u1ECD c\u1EA1p ch\xEDch"
+  warning: "C\xE1t d\u01B0\u1EDBi ch\xE2n s\u1ED9t so\u1EA1t, b\u1ECD c\u1EA1p tr\u1ED3i l\xEAn!"
+  voice: 47
+  attackSound: 40
+  walkSpeed: 1.6
+  runSpeed: 4.4
+  lowestGround: 6
+  highestGround: 6
+  roamRadius: 1
+  senseRadius: 3.4
+  giveUpDistance: 13
+  fearsFire: 0
+  damage: 18
+  reach: 2.4
+  windupSeconds: 0.5
+  lungeSpeed: 8
+  lungeSeconds: 0.22
+  hitRadius: 1.4
+  recoverSeconds: 1.5
+  poisonSeconds: 8
+  burnSeconds: 0
+  heavy: 1
+  burrows: 1
+  boss: 0
+  zone: 3
+  offShore: 0
+  groupSize: 1
+  amount: 16
+  returnSeconds: 360

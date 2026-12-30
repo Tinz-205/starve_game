@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08e8fd99847a6d1408ab60f6241d685d, type: 3}
+  m_Name: AoChiuNhiet
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Items.OutfitData
+  idleDown:
+  - {fileID: 21300000, guid: 7aa8a03cef6d39643ae2059d26fcd7c4, type: 3}
+  - {fileID: 21300000, guid: ac1e87447204fdf4896db3fb9ef77395, type: 3}
+  idleUp:
+  - {fileID: 21300000, guid: 1a42de88f15cf7c48bc1e4cd95da742e, type: 3}
+  - {fileID: 21300000, guid: 05765c5b07cf62d46950be9c3057075e, type: 3}
+  idleSide:
+  - {fileID: 21300000, guid: 3354b9a0c7ebc9c49970ecf154fa82a2, type: 3}
+  - {fileID: 21300000, guid: 999acc633ec308d4da47ec65ee54023e, type: 3}
+  walkDown:
+  - {fileID: 21300000, guid: e0166af16b7744e4dbcd3a095a31f782, type: 3}
+  - {fileID: 21300000, guid: 50b804381758e5949aa567d23d344974, type: 3}
+  - {fileID: 21300000, guid: 23252c8ade333c5418439a6be2412b10, type: 3}
+  - {fileID: 21300000, guid: 99f0940961796e646b4414d752be2994, type: 3}
+  walkUp:
+  - {fileID: 21300000, guid: 2f4a29c6eb68fbb4e9f413e6e816fae5, type: 3}
+  - {fileID: 21300000, guid: 1a4d480386d753d4e81a75b628009968, type: 3}
+  - {fileID: 21300000, guid: edd32d30e7c19bc44b879d4d24d5e9be, type: 3}
+  - {fileID: 21300000, guid: 202096b8483a2d749bd077b79d67ba4c, type: 3}
+  walkSide:
+  - {fileID: 21300000, guid: f4fea3aec77549643a6824a527860a79, type: 3}
+  - {fileID: 21300000, guid: 4c729da7a00cb4745b61eb1643410791, type: 3}
+  - {fileID: 21300000, guid: 6b4b0a3a08c54344ebb6d224864455b2, type: 3}
+  - {fileID: 21300000, guid: a8b4138159bff6c4baf2d251bbaaeeeb, type: 3}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7d3fc92a63462f4aa2abef2403ae158, type: 3}
+  m_Name: gold_ingot
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Items.ItemData
+  displayName: "Th\u1ECFi v\xE0ng"
+  icon: {fileID: 21300000, guid: ac7ce7cae1e293e4bbe2aad85ac8f333, type: 3}
+  kind: 0
+  maxStack: 99
+  food: 0
+  water: 0
+  health: 0
+  cooked: {fileID: 0}
+  leftover: {fileID: 0}
+  refilled: {fileID: 0}
+  healOverTime: 0
+  armor: 0
+  coldProtection: 0
+  breathSaving: 0
+  outfit: {fileID: 0}
+  tool: 0
+  toolTier: 1
+  damage: 4
+  slowSeconds: 0
+  lightRadius: 0
+  warmthPerSecond: 0
+  placedPrefab: {fileID: 0}
+  onGrid: 0
+  onWater: 0
+  placeRadius: 0.55
+  fuelSeconds: 0

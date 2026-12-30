@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5bccc1b2a23e149b5b11f8efb25375, type: 3}
+  m_Name: ThanLanCat
+  m_EditorClassIdentifier: Assembly-CSharp::LucDiaMoi.Animals.AnimalData
+  displayName: "Th\u1EB1n l\u1EB1n c\xE1t"
+  temperament: 0
+  health: 25
+  loot:
+  - item: {fileID: 11400000, guid: ccba97c93f3d63c4ba581947baba98f1, type: 2}
+    min: 1
+    max: 2
+  points: 10
+  killText: "b\u1ECB th\xFA t\u1EA5n c\xF4ng"
+  warning: 
+  walkSpeed: 1.4
+  runSpeed: 5.4
+  lowestGround: 6
+  highestGround: 6
+  roamRadius: 8
+  senseRadius: 3.4
+  giveUpDistance: 20
+  fearsFire: 0
+  damage: 0
+  reach: 2
+  windupSeconds: 0.4
+  lungeSpeed: 9
+  lungeSeconds: 0.25
+  hitRadius: 1
+  recoverSeconds: 1.5
+  poisonSeconds: 0
+  burnSeconds: 0
+  heavy: 0
+  burrows: 1
+  boss: 0
+  zone: 3
+  offShore: 0
+  groupSize: 1
+  amount: 14
+  returnSeconds: 150
